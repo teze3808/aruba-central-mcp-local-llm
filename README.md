@@ -47,7 +47,11 @@ Prompts beyond AP status and the existing topology example are starting points; 
 
 > **Prompt:** “How many APs are online or offline?”
 >
-> **Result:** 25 total · 24 online · 1 offline (96% online)
+> **Bionic reply (captured):** From the latest AP inventory fetch:
+>
+> 🟢 Online: 24 APs  
+> 🔴 Offline: 1 AP  
+> Total: 25 APs (96% online)
 
 ![Redacted Bionic lab aggregate showing 25 total access points, 24 online and 1 offline](assets/ap-status-lab.svg)
 
