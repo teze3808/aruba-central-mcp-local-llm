@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">AP status with local Qwen and HPE-hosted Aruba Central MCP</title><desc id="desc">Redacted lab aggregate: 25 total, 24 online, 1 offline.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0A1425"/><stop offset="1" stop-color="#153347"/></linearGradient></defs>
+<rect width="1200" height="630" rx="32" fill="url(#bg)"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#F8FAFC">
+<text x="65" y="76" fill="#7DD3FC" font-size="20" font-weight="bold" letter-spacing="3">NETWORK OPERATIONS  /  LAB TEST</text>
+<text x="65" y="149" font-size="47" font-weight="bold">How many APs are online or offline?</text>
+<text x="65" y="196" font-size="24" fill="#C0D0DF">Bionic · Qwen running locally · HPE-hosted Aruba Central MCP</text>
+<g fill="#13263B" stroke="#335065"><rect x="65" y="255" width="340" height="182" rx="18"/><rect x="430" y="255" width="340" height="182" rx="18"/><rect x="795" y="255" width="340" height="182" rx="18"/></g>
+<g font-size="20" font-weight="bold" letter-spacing="2"><text x="93" y="303" fill="#BFD4E8">TOTAL APs</text><text x="458" y="303" fill="#72EDB7">ONLINE</text><text x="823" y="303" fill="#FEB8A8">OFFLINE</text></g>
+<g font-size="85" font-weight="bold"><text x="93" y="398">25</text><text x="458" y="398" fill="#72EDB7">24</text><text x="823" y="398" fill="#FEB8A8">1</text></g>
+<path d="M65 488h1070" stroke="#3C566B"/>
+<text x="65" y="535" fill="#C0D0DF" font-size="22">Read-only inventory  ·  Redacted lab aggregate</text>
+<text x="65" y="573" fill="#95ADBF" font-size="20">No cloud LLM used for this test. Central and MCP remain hosted by HPE.</text>
+</g></svg>
