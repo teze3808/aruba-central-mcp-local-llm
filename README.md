@@ -2,6 +2,12 @@
 
 A hands-on guide for customers and partners evaluating **HPE-hosted Aruba Central MCP** with a local model such as Qwen. This is an independent lab guide, not an HPE product or a repository for the MCP server.
 
+## How a question travels
+
+![Animated flow: Bionic uses Qwen locally, calls the HPE-hosted MCP service over HTTPS, and receives live evidence from Aruba Central](assets/central-mcp-flow.gif)
+
+**Bionic ⇄ local Qwen** stays on your workstation. **Bionic ⇄ HPE-hosted MCP ⇄ Aruba Central** is the tool and data path. The model proposes the tool call; Bionic sends it, receives the results, and passes them back to local Qwen for the answer.
+
 ## Why pair hosted MCP with local inference?
 
 | Layer | Where it runs | What it does |
