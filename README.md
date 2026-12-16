@@ -22,6 +22,8 @@ Local inference is **not** offline or air-gapped: the MCP client still connects 
 
 ## Quick start: Bionic + Qwen
 
+**What I tried in the lab:** I attached the authorized setup PDF in Bionic and typed `help me to setup mcp`. Bionic guided the configuration, and I entered the Central bearer access token in its protected input, not in the chat. I then checked that the server was connected and ran a read-only query. The equivalent manual checks are below. Use only a guide you are authorized to share with that client, and review any proposed configuration before applying it.
+
 1. Confirm hosted MCP access and use the tenant endpoint and authentication instructions provided by your HPE contact. Confirm availability and approved clients for your environment; this lab is not a support or GA statement.
 2. In [LM Studio Bionic](https://lmstudio.ai/docs/bionic/models), choose a tool-capable model from the **Local** model picker. The lab model was **Qwen4 35B A3B, 4-bit MLX**. Start with a small query if you are comparing models.
 3. In the client's MCP settings, add the authorized server with **Streamable HTTP** and the authentication specified by HPE. Where bearer authentication is required, use the access token in the client's protected input. Never put a token in chat, screenshots, or version control. No endpoints or credentials are included here.
